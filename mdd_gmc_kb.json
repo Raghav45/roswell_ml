@@ -1,0 +1,144 @@
+{
+  "kb": {
+    "Hypothyroidism": {
+      "symptoms": [
+        {
+          "name": "fatigue",
+          "overlaps_mdd": true
+        },
+        {
+          "name": "weight gain",
+          "overlaps_mdd": true
+        },
+        {
+          "name": "cold intolerance",
+          "overlaps_mdd": false
+        },
+        {
+          "name": "dry/coarse skin",
+          "overlaps_mdd": false
+        }
+      ]
+    },
+    "Iron-deficiency Anemia": {
+      "symptoms": [
+        {
+          "name": "fatigue",
+          "overlaps_mdd": true
+        },
+        {
+          "name": "dypnea on exertion",
+          "overlaps_mdd": false
+        },
+        {
+          "name": "pallor",
+          "overlaps_mdd": false
+        },
+        {
+          "name": "headache",
+          "overlaps_mdd": true
+        },
+        {
+          "name": "pica",
+          "overlaps_mdd": false
+        }
+      ]
+    },
+    "Diabetes Mellitus": {
+      "symptoms": [
+        {
+          "name": "polydipsia",
+          "overlaps_mdd": false
+        },
+        {
+          "name": "polyuria",
+          "overlaps_mdd": false
+        },
+        {
+          "name": "unexplained weight loss",
+          "overlaps_mdd": true
+        },
+        {
+          "name": "increased hunger",
+          "overlaps_mdd": true
+        },
+        {
+          "name": "fatigue",
+          "overlaps_mdd": true
+        }
+      ]
+    },
+    "Obstructive Sleep Apnea": {
+      "symptoms": [
+        {
+          "name": "nocturnal gasping/choking",
+          "overlaps_mdd": false
+        },
+        {
+          "name": "daytime sleepiness",
+          "overlaps_mdd": true
+        },
+        {
+          "name": "unrefreshing sleep",
+          "overlaps_mdd": true
+        },
+        {
+          "name": "loud or irregular snoring",
+          "overlaps_mdd": false
+        },
+        {
+          "name": "witnessed apneas",
+          "overlaps_mdd": false
+        }
+      ]
+    },
+    "Vitamin B12 deficiency": {
+      "symptoms": [
+        {
+          "name": "fatigue",
+          "overlaps_mdd": true
+        },
+        {
+          "name": "anemia",
+          "overlaps_mdd": false
+        },
+        {
+          "name": "peripheral neuropathy",
+          "overlaps_mdd": false
+        },
+        {
+          "name": "cognitive impairment",
+          "overlaps_mdd": true
+        },
+        {
+          "name": "gait disturbances",
+          "overlaps_mdd": false
+        }
+      ]
+    }
+  },
+  "all_symptoms": [
+    "cold intolerance",
+    "dry/coarse skin",
+    "weight gain",
+    "dyspnea on exertion",
+    "fatigue",
+    "headache",
+    "pallor",
+    "pica",
+    "polydipsia",
+    "polyuria",
+    "weight gain",
+    "anemia",
+    "cognitive impairment",
+    "daytime sleepiness",
+    "gait disturbances",
+    "increased hunger",
+    "loud or irregular snoring",
+    "nocturnal gasping/choking",
+    "peripheral neuropathy",
+    "unexplained weight loss",
+    "unrefreshing sleep",
+    "witnessed apneas"
+  ]
+}
